@@ -1,76 +1,118 @@
 #EXTM3U
-# Generated: 2026-12-23 07:30:37 UTC
-# Total streams: 24
+# Generated: 2026-12-23 14:59:23 UTC
+# Total streams: 38
 
 # --- Favourites ---
 #EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/9/2/5/925aae1cb08f60c56b9a09e720b46196-full" group-title="Favourites",redpointx_ [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+https://video.whitetrafsa.com/production/mock-hls/4x3/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/tommy_and_sophie.jpg" group-title="Favourites",tommy_and_sophie [chaturbate]
-https://edge10-sea.live.mmcdn.com/v1/edge/streams/origin.tommy_and_sophie.01MAGS5Y9RXC7XRMTS3CJMBCPG/llhls.m3u8?token=eyJhbGciOiJSU0EtT0FFUC0yNTYiLCJlbmMiOiJBMjU2R0NNIn0.B8Ac6rB3M7xX4Ea7-Mq2DQ3_yROB4UUeLBUMmaGN8XG5vee1rChxyD9dEaHxiAutyjScdLozoJ_G0aP9Ia9gxocUya3Kxjll18rXCgZBA_3NqLU8bZtUb0SCXlKMb8ThX6iUO_tdDCCS-Pdi0ACm9vxgkepRcRG_IcfIqp269dTyHC0EaLXzYAijM_XPgM2KeH-sQI0rIsA_D7Bbc5-n5V0KgGokGFCKq26bxQIQpqFRAOhcIg0dDMy7L_S4EhluDw7BU2F03CqsNQoLdBzyLC2X11PcPskC72ii8WwxWU5bMcJzA_rD-aYoDmxsZZGerxscK1pZFzP0ihs6pj5uNg.6E-gbsP9rEhUxLtJ.tXhyMZTnDMDJILnA185nzCf0robxxwJKp7OKLpGUO7k9TCWmbK1zjULAt-LFmXmWaLT__D5eAN6ngSnZ4bLMgoS4bIzt7jyn0uEN-_j9CW6_GRBXlIIZYCNUFKKOmqChrJMJvioKVYkb2f71BcuoQHEkfU-rkc1koiHnQy4p_v3KmzsEb7rl-oZbBZnLVTZTDkq6m1qxNWPVXbqwl-0hTRem1rWqvj4dQN5wkhBdgeo4RXp_2LmX5T71MUHwE423UFS-agBTm_2AmTEc58YIudjvVFenNSUaV0mB-20nZgoW8Es-OGaFFVR5gs1NskgK0gefoWzFrAlYDRZKlDWyZrDNyrjL37qneQvqzsWPY0QHKV-18gciTYQkM_D6yXQO5ZLadLKUDuj4A55-DlNY_7zkl0Egjl_U4cNzLvcStvgdX_BdqFoHbjzR1wykSVIJJ7NXJqzVy62n2aYLOGiDkt12IuRlYgIEwLXt4FLyF6renOCvBITE5aPxL8JX3y4SRKfH3o16xXoFs1jbomEC61BzDLHl3U73A9zsq1yMew.KPzdrR5aMbDttFBF-mA9Rw
-
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/denobluora.jpg" group-title="Favourites",denobluora [chaturbate]
-https://edge7-sea.live.mmcdn.com/v1/edge/streams/origin.denobluora.01MAG6QP3P4C9CSP8FGVNH0TKS/llhls.m3u8?token=eyJhbGciOiJSU0EtT0FFUC0yNTYiLCJlbmMiOiJBMjU2R0NNIn0.igoCpAoYoJ0FjcNWsIxaH6LYUSPxON5IZqzH1R-Cpaq4SyW_DnCGgq8lw2r75LcIHAlkT6O1nzTEV0elu3C7EQBbLX0MJBGDCg5TzEeS1-1MCWvsTEyqON6yC29by3_wWXYP3IuFQZUlSBljexsw1SMIL2SF-1eB5djnPAqM1rzutDMfxhs0CNd5fQyC7odu2oWksJcTbIorkSjdAwbPvP-kpBHjzfmryK8HCwGcTm2sjbD4fQEMO6L4tT5eMWdX-BJNN-6MUFA3zn0XPX2q24WocGjRdmixte6VqWnia4J603FnoPjhycxaTpWMKRBrQ0kfWda7VT3HHbuNWm_Ipg.Q6RLuz1X6MRSb3M7.IuI6_0jvsn95ZzBFAD4MWHOSEOB1EXaCfcOhqgXGqr75iMGIodn_flvCnoad6ZbRm8qPCXLdslR1quzTu6bGOGPJVfAGu0dft0hC7pEgOxuhkb1xg4Qs-IWkYfHVXscPciQ2hCnpDwR62e39GewPeOuyVL1THfwHnBDSD4EWme4JhDtwcjapxDqf2bP7inidyJ-X3IPluDpU3NP7-nMyED2pirZDuof6AxYUHyQj_aSiXyX4h_DV3f2hepLgksnXg1TQZABibq40QHgJuhOE4O9SkZFFT-h4y2uq4C92NSCLuuM9B_m6iUbkhQU_DcqxQjuah1oCHQldCd4uvjxohLsNqCEU9DLec0xL7I_pQ7C5fqrxQUaNWi_bqLSuZl4rkeInD-PWKFkkHKj-w5d0yxRE9SBcZzQNo9_siUz1WJ4Qucl3IcElid7Kl6tCkBdnq22HLCC0je0HR_4QB1vNeWHhkzQx4CRm1OgfAz1ic0d8NjDQP5AdOCCld5WIsLUhYMcr-5QF0b91yYd6qi0dTbcI.u5rXbbjWvTcCo4yOUPy6yQ
-
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/shannelpink_.jpg" group-title="Favourites",shannelpink_ [chaturbate]
-https://edge25-sea.live.mmcdn.com/v1/edge/streams/origin.shannelpink_.01MAGP4QMQ82ED6S9SGK38E6MH/llhls.m3u8?token=eyJhbGciOiJSU0EtT0FFUC0yNTYiLCJlbmMiOiJBMjU2R0NNIn0.EfbufEsyb775ZddFTf_EOCihlNdXq77xDxKtCgAP7oJBJjuJBfadZazH2ExvkRlaDBXflD2DYH1mGteb4EJorvJlTjGm2YAs9D_AmaEZ5k3XxPIwAr0VFX0M1R4ldor98C72Lruw4EUEgj9Bn2Lb216CRrQp0nQ7DxXds-sqdIPmzIkUh10_-YydPxBiPig8fJm4qLQHJqMGKf0Sr-YRd-XyX9gCOVfpZ5nh2X1tbzB8iXxz1LF6_vJMy8EgPoiGHcA_oMcRt11rmrOUyJxV8A0oxGigIml8rUnOxepAL0uyK__qDOXP6rYm81BYPXEBbLoNA9L0twKrON3BN2AjyQ.rHXNndVmQWM5SNdT.jsfWdsLfgHheK8j5SXQFZH32jGgXLDfJFsTo7u10ZMmQ_7h-meIOadXvVWNI9cfkh2dxM9rztwsAVfNrtvXPebgC6bEmlQs1zSNkb9KXjmmdsWJqIu5L0vEBxgt0GDV1KDyAmaeIPqwYjo0kfDa4jwDGkVvlHrGz-bnqC2Zl3fUlSWFzn24Nvw80o1Eh4LGBzJd60wiMLlR9Giq-xPcnmK6hIlA5VYeUdJ9cV4K-PaS8N-H91643p6KZqLPPHSbjQkrQRBfo5xipCVF0v2Kd2uLoLRXoUq9xjeNLtIf-rFka2ihdFkqsezNRpxIMJvGNXVSdfpbaOPusGk2XUMj9dw6Sa5hUXO0ai_jE9zHCufbzd3mM9jmWcT_mTPqvZVhKbKgA-XwKayJu6TqQKsH6uEwOllm49yn3yRKCG4AhCKgTSPUBfbsaVdcdJfnydstzlToNFq7vgcWN23BmvIQ5d2JCwVDZtOolcG1FzMtaH0wRiKUOHweoB_E4QTZSlzJbg4sKF4dDeZWhEp9VDBnXZNweoriHY1U.n73O7XymaKzannpZfszn-A
-
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/bridgetbottrell.jpg" group-title="Favourites",stupid_little_kitten [chaturbate]
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/0/4/8/048ed7d6a74a4ff7253b914ca9544db7-full" group-title="Favourites",tommy_and_sophie [stripchat]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/maskedurbate.jpg" group-title="Favourites",lilkimchii [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/hikomi_.jpg" group-title="Favourites",denobluora [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/amazing_girls_fetishx.jpg" group-title="Favourites",shannelpink_ [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/eatmypie69.jpg" group-title="Favourites",stupid_little_kitten [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/9x16/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/donnypray.jpg" group-title="Favourites",lilkimchii [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/andy_and_emma.jpg" group-title="Favourites",_tenderpassion_ [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/shannelpink_.jpg" group-title="Favourites",_tenderpassion_ [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/elaa_xx.jpg" group-title="Favourites",gimbobar [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/chaparra19.jpg" group-title="Favourites",gimbobar [chaturbate]
-https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/max_7_7_7_.jpg" group-title="Favourites",beawolf1887 [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/nympho_nathy_sophi.jpg" group-title="Favourites",beawolf1887 [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/b/e/1/be14b9719398aa964c2421d464d9af8f-full" group-title="Favourites",dolls_wallen [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/_magic_kis.jpg" group-title="Favourites",miamax88 [chaturbate]
-https://video.whitetrafsa.com/production/mock-hls/4x3/master.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/electra_bdsm_.jpg" group-title="Favourites",miamax88 [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-cdn.strpst.com/avatars/8/8/6/8869eb6cc486adff12d039082d527832-full" group-title="Favourites",twogirls2boys [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/4x3/master.m3u8
+https://video.whitetrafsa.com/production/mock-hls/9x16/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/afro_happy__06.jpg" group-title="Favourites",hakxram [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/hit_girl_.jpg" group-title="Favourites",hakxram [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/pleasurebabyyy.jpg" group-title="Favourites",evaandtommi [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/melena_sky.jpg" group-title="Favourites",evaandtommi [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/4/3/c/43ca9bef23a125dc410bc744a1112a79-full" group-title="Favourites",calehot98 [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/1cherryberry1.jpg" group-title="Favourites",bonieandclyde1 [chaturbate]
-https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/soft_animal.jpg" group-title="Favourites",bonieandclyde1 [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-cdn.strpst.com/avatars/9/d/3/9d31391869d666ac9c21ec1346e7d36d-full" group-title="Favourites",lovers_clover_x [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-cdn.strpst.com/avatars/0/8/f/08faa4d464d4eb1b35105d2b2d91ff33-full" group-title="Favourites",drake_and_zara [stripchat]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/archancel.jpg" group-title="Favourites",lailaasher [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/sloane_cute.jpg" group-title="Favourites",lailaasher [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/sosabless.jpg" group-title="Favourites",sc_andre [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/swett_lady_.jpg" group-title="Favourites",sc_andre [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/0/a/3/0a357035e7bc4b31a50ac5202cab073a-full" group-title="Favourites",beibi_sin [stripchat]
-https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/lujourpair.jpg" group-title="Favourites",loyliksi [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/lexy_and_mia.jpg" group-title="Favourites",cumplaycouple [chaturbate]
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/wekeepyoursecret.jpg" group-title="Favourites",loyliksi [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
 
-#EXTINF:-1 group-title="Favourites",bellapazzia13 [stripchat]
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/2/2/c/22c7acdad2229e62ba3d57a4e7a0f86f-full" group-title="Favourites",alissa_and_alann [stripchat]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/tiffany_054.jpg" group-title="Favourites",dreamspussy [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/twink_dennis.jpg" group-title="Favourites",notfallenangel [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/7/8/6/786f9b71e5840fc6d8e610a584fcaa4c-full" group-title="Favourites",lola_linss [stripchat]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/b/9/6/b9689263b369e301f60761aca2511df6-full" group-title="Favourites",_sweetandsinner_ [stripchat]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/rakses.jpg" group-title="Favourites",butterfly_on_dick [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/anabel054.jpg" group-title="Favourites",ashleyandzamir [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/asian_cpl111.jpg" group-title="Favourites",sam_y_sen [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/hollyxeva.jpg" group-title="Favourites",gamebelka [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/evit_dirty_mind_.jpg" group-title="Favourites",juliyajam [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/mara_stormy.jpg" group-title="Favourites",amateur2friendswithbenefits [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/tifanny_val.jpg" group-title="Favourites",jessdant_luv [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/wildchemistry98.jpg" group-title="Favourites",limiyan [chaturbate]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/8/3/e/83eeb3f65859fbbac519f8673a6e21ef-full" group-title="Favourites",marilyn_mike [stripchat]
+https://video.whitetrafsa.com/production/mock-hls/3x4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static-proxy.strpst.com/avatars/7/7/b/77baaf399cbc3349cdf0fe63b63439b8-full" group-title="Favourites",lost_wanderers [stripchat]
+https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.live.mmcdn.com/ri/maddison_jade.jpg" group-title="Favourites",keutypie [chaturbate]
 https://video.whitetrafsa.com/production/mock-hls/16x9/master.m3u8
